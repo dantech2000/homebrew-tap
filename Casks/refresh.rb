@@ -6,25 +6,25 @@ cask "refresh" do
     end
   end
 
-  version "0.18.4"
+  version "0.18.5"
 
   on_macos do
     on_arm do
-      sha256 "c909fb732114e590309b4908f41611219e8885f88a7327b6d1992a7ab04391e5"
+      sha256 "837038174cd41dffed2c31fe3f0e53aba0003339a3c0149f605fa0da0f3cb4a2"
       url "https://github.com/dantech2000/refresh/releases/download/v#{version}/refresh_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "9c1aafd74d1a0364676f8e129166ce94b64f1f64c6bba1f9dcda61df5daf68f3"
+      sha256 "ec106294ce4a6b46b83109d611a7d183c778c4b346587e9d41d06587b424cde4"
       url "https://github.com/dantech2000/refresh/releases/download/v#{version}/refresh_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "8beb0356dd6aacb84998e1fd2fa498be4211da6f906836a422db08e2277fa7be"
+      sha256 "626feeecc6e199ee008a7694ba1a398aff40f19b38cc90157a7a0c1b1e36e72b"
       url "https://github.com/dantech2000/refresh/releases/download/v#{version}/refresh_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "f408ecf9d41d188945a82292878020e6f6edc1ec70b876a50c10dc08d4177f3b"
+      sha256 "889c5999329ab2e7632f4896ba7742b78ac2d95fe93f4c743abe3b8a21faf639"
       url "https://github.com/dantech2000/refresh/releases/download/v#{version}/refresh_#{version}_linux_amd64.tar.gz"
     end
   end
